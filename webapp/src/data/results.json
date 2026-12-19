@@ -1,5 +1,5 @@
 {
-  "note": "Tỉ số THỰC TẾ tự lấy từ football-data.org (cập nhật 2026-12-19T18:00:03.236Z). Chạy lại: node scripts/fetch_results.js",
+  "note": "Tỉ số THỰC TẾ tự lấy từ football-data.org (cập nhật 2026-12-19T21:06:02.300Z). Chạy lại: node scripts/fetch_results.js",
   "results": {
     "1": {
       "home": 2,
